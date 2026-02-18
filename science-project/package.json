@@ -14,7 +14,7 @@
     "firebase": "^12.0.0",
     "framer-motion": "^12.23.12",
     "lucide-react": "^0.536.0",
-    "next": "15.4.4",
+    "next": "15.4.10",
     "normalize.css": "^8.0.1",
     "react": "19.1.0",
     "react-dom": "19.1.0",
